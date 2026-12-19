@@ -1,2 +1,2 @@
 # Beginner
-屎山代码
+a small game about school 
